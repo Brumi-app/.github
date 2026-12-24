@@ -1,0 +1,29 @@
+# Voor agents: een issue via de API vult dit formulier niet vanzelf in. Gebruik dan elk "label" hieronder als kop (### label),
+# in deze volgorde, en zet de labels van dit formulier er zelf op. Weet je iets niet, schrijf "Onbekend". Vul nooit iets in dat je niet weet.
+# De koppen zijn vaste ankers voor de triage. Wijzig je een "label" of "id", controleer dan ook de triage-instructies.
+name: ❓ Vraag of hulp
+description: Je komt ergens niet uit, bijvoorbeeld met installeren, Android Auto of een instelling.
+title: "[Vraag] "
+labels: ["question", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English or German is fine too. Dit issue is openbaar, dus laat persoonlijke gegevens weg. Heb je een beveiligingslek gevonden? Zet hier alleen dat je contact wilt, zonder uitleg over het lek.
+  - type: textarea
+    id: vraag
+    attributes:
+      label: Wat is je vraag?
+      placeholder: Brumi staat op mijn telefoon, maar ik zie hem niet in Android Auto. Hoe krijg ik dat werkend?
+    validations:
+      required: true
+  - type: textarea
+    id: geprobeerd
+    attributes:
+      label: Wat heb je al geprobeerd?
+  - type: input
+    id: versie
+    attributes:
+      label: Versie van Brumi, telefoon en auto
+      description: Alleen als het voor je vraag uitmaakt.
+      placeholder: Brumi 0.3.1, Pixel 9 met Android 16, Volkswagen ID.3

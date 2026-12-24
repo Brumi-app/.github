@@ -1,0 +1,70 @@
+# Voor agents: een issue via de API vult dit formulier niet vanzelf in. Gebruik dan elk "label" hieronder als kop (### label),
+# in deze volgorde, en zet de labels van dit formulier er zelf op. Weet je iets niet, schrijf "Onbekend". Vul nooit iets in dat je niet weet.
+# De koppen zijn vaste ankers voor de triage. Wijzig je een "label" of "id", controleer dan ook de triage-instructies.
+name: 🛠️ Ontwikkelwerk (team)
+description: Voor de eigenaar, ontwikkelaars en agents. Gebruiker? Kies liever een van de andere formulieren.
+title: "[Taak] "
+labels: ["taak", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Dit issue is openbaar.** Zet er geen serveradressen, sleutels, beveiligingszwaktes, interne plannen of cijfers in.
+  - type: dropdown
+    id: soort
+    attributes:
+      label: Soort werk
+      options:
+        - Nieuwe functie
+        - Verbetering
+        - Bug oplossen
+        - Onderzoek
+        - Onderhoud of techniek
+        - Server
+        - Documentatie
+    validations:
+      required: true
+  - type: textarea
+    id: doel
+    attributes:
+      label: Doel
+      description: Welk probleem lossen we op en voor wie? Wat merkt de gebruiker ervan?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context en bronnen
+      description: Aanleiding, gerelateerde issues, bestanden en eerdere besluiten. Geef aan wat vaststaat en wat een aanname is.
+    validations:
+      required: true
+  - type: textarea
+    id: klaar-als
+    attributes:
+      label: Klaar als
+      description: Controleerbare punten. Denk aan telefoon, Android Auto, alle thema's, dag en nacht en geluid.
+      placeholder: |
+        - [ ] De gebruiker kan ...
+        - [ ] Getest op ...
+    validations:
+      required: true
+  - type: textarea
+    id: niet-doen
+    attributes:
+      label: Hoort er niet bij
+      description: Voorkomt dat het werk ongemerkt groter wordt.
+  - type: textarea
+    id: aanpak
+    attributes:
+      label: Voorgestelde aanpak
+      description: Mag leeg blijven. De triage vult dit aan.
+  - type: textarea
+    id: risico
+    attributes:
+      label: Risico's en afhankelijkheden
+      description: Bijvoorbeeld een serverupdate, privacy, kosten, regels per land of iets dat alleen de eigenaar kan regelen.
+  - type: textarea
+    id: open-vragen
+    attributes:
+      label: Open vragen
+      description: Zet erbij wie de vraag moet beantwoorden.

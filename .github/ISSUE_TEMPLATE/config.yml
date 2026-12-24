@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Nieuwste versie downloaden
+    url: https://github.com/Brumi-app/brumi/releases
+    about: Kijk eerst of je de nieuwste versie hebt. Misschien is het al opgelost.
+  - name: Bestaande meldingen bekijken
+    url: https://github.com/Brumi-app/brumi/issues
+    about: Staat jouw melding er al bij? Vul die dan aan met een reactie.

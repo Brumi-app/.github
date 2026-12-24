@@ -1,0 +1,66 @@
+# Voor agents: een issue via de API vult dit formulier niet vanzelf in. Gebruik dan elk "label" hieronder als kop (### label),
+# in deze volgorde, en zet de labels van dit formulier er zelf op. Weet je iets niet, schrijf "Onbekend". Vul nooit iets in dat je niet weet.
+# De koppen zijn vaste ankers voor de triage. Wijzig je een "label" of "id", controleer dan ook de triage-instructies.
+name: 🎨 Thema of vormgeving
+description: Een idee voor een thema, of iets dat slecht leesbaar is of er niet goed uitziet.
+title: "[Thema] "
+labels: ["thema", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English or German is fine too. Dit issue is openbaar, dus laat persoonlijke gegevens weg.
+  - type: dropdown
+    id: soort
+    attributes:
+      label: Wat wil je melden?
+      options:
+        - Slecht leesbaar of te weinig contrast
+        - Iets ziet er verkeerd uit
+        - Verbetering van een bestaand thema
+        - Idee voor een nieuw thema
+    validations:
+      required: true
+  - type: input
+    id: thema
+    attributes:
+      label: Welk thema?
+      description: Vul bij een nieuw idee een werktitel in.
+      placeholder: Krijtbord
+    validations:
+      required: true
+  - type: dropdown
+    id: weergave
+    attributes:
+      label: Bij welke weergave?
+      multiple: true
+      options:
+        - Dag
+        - Nacht
+        - Telefoon staand
+        - Telefoon liggend
+        - Android Auto
+        - Maakt niet uit of n.v.t.
+    validations:
+      required: true
+  - type: textarea
+    id: beschrijving
+    attributes:
+      label: Wat zie je en wat zou beter zijn?
+      description: Noem het onderdeel, zoals de kaart, instructie, snelheid of knoppen. Vertel bij een nieuw idee over sfeer, kleuren en vormen.
+      placeholder: Op de nachtkaart valt de straatnaam weg tegen de achtergrond. Een lichtere letter zou helpen.
+    validations:
+      required: true
+  - type: input
+    id: versie
+    attributes:
+      label: Versie van Brumi
+      description: Weet je het niet? Vul dan "Onbekend" in. Bij een nieuw idee mag dit "n.v.t." zijn.
+      placeholder: 0.3.1
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Beelden en andere informatie
+      description: Een schermafbeelding helpt hier veel. Voeg alleen voorbeelden toe die je mag delen. Bestaande merken en figuren kunnen we niet namaken.

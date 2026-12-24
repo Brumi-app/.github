@@ -1,0 +1,76 @@
+# Voor agents: een issue via de API vult dit formulier niet vanzelf in. Gebruik dan elk "label" hieronder als kop (### label),
+# in deze volgorde, en zet de labels van dit formulier er zelf op. Weet je iets niet, schrijf "Onbekend". Vul nooit iets in dat je niet weet.
+# De koppen zijn vaste ankers voor de triage. Wijzig je een "label" of "id", controleer dan ook de triage-instructies.
+name: 🗺️ Kaart, route of verkeer klopt niet
+description: Een weg, route, snelheidslimiet, bord, file, flitser, laadpaal of tankstation klopt niet.
+title: "[Kaart] "
+labels: ["kaart en verkeer", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dank je voor je melding! English or German is fine too.
+
+        **Dit issue is openbaar.** Noem de plek waar het misgaat, maar nooit je huis- of werkadres of je hele rit. Kies bij een route een punt onderweg.
+  - type: dropdown
+    id: onderwerp
+    attributes:
+      label: Wat klopt er niet?
+      multiple: true
+      options:
+        - Route of omleiding
+        - Aankomsttijd
+        - Snelheidslimiet
+        - Rijstroken of matrixborden
+        - File, ongeval, wegwerk of afsluiting
+        - Flitser of trajectcontrole
+        - Weg, straatnaam of wegnummer
+        - Laadpaal of tankstation
+        - Adres of plaats zoeken
+        - Iets anders
+    validations:
+      required: true
+  - type: input
+    id: plek
+    attributes:
+      label: Waar is het?
+      description: Weg, plaats en rijrichting. Een kaartlink of hectometerpaal helpt ook.
+      placeholder: A28 bij Amersfoort, richting Zwolle, hectometerpaal 23,4
+    validations:
+      required: true
+  - type: textarea
+    id: toont
+    attributes:
+      label: Wat toont of zegt Brumi?
+      placeholder: Brumi toont 130 km/h.
+    validations:
+      required: true
+  - type: textarea
+    id: werkelijkheid
+    attributes:
+      label: Hoe is het in werkelijkheid?
+      description: Vertel ook hoe je dit weet, zoals een bord langs de weg.
+      placeholder: Op de borden staat overdag 100 km/h.
+    validations:
+      required: true
+  - type: input
+    id: moment
+    attributes:
+      label: Wanneer zag je het?
+      description: Datum en tijd ongeveer. Verkeersinformatie verandert snel.
+      placeholder: 24 december 2026, rond 17:30
+    validations:
+      required: true
+  - type: input
+    id: versie
+    attributes:
+      label: Versie van Brumi
+      description: Weet je het niet? Vul dan "Onbekend" in.
+      placeholder: 0.3.1
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Beelden en andere informatie
+      description: Bij een vreemde route helpen de gekozen routeopties en tussenstops. Maak nooit een schermafbeelding tijdens het rijden.

@@ -1,0 +1,58 @@
+# Voor agents: een issue via de API vult dit formulier niet vanzelf in. Gebruik dan elk "label" hieronder als kop (### label),
+# in deze volgorde, en zet de labels van dit formulier er zelf op. Weet je iets niet, schrijf "Onbekend". Vul nooit iets in dat je niet weet.
+# De koppen zijn vaste ankers voor de triage. Wijzig je een "label" of "id", controleer dan ook de triage-instructies.
+name: 💡 Idee of wens
+description: Iets nieuws of iets dat beter, sneller of makkelijker kan.
+title: "[Wens] "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Leuk dat je meedenkt! Eén idee per issue werkt het best. English or German is fine too. Dit issue is openbaar, dus laat persoonlijke gegevens weg.
+  - type: textarea
+    id: situatie
+    attributes:
+      label: Waar loop je tegenaan?
+      description: Beschrijf de situatie, niet meteen de oplossing. Zo vinden we soms iets nog beters.
+      placeholder: Bij een lange rit weet ik niet waar ik voordelig kan tanken zonder ver om te rijden.
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: Wat zou je graag willen?
+      placeholder: Een voorstel voor een tankstop langs de route, met de prijs en extra reistijd.
+    validations:
+      required: true
+  - type: dropdown
+    id: onderdeel
+    attributes:
+      label: Waar gaat het over?
+      multiple: true
+      options:
+        - Route en navigatie
+        - Verkeer en meldingen
+        - Kaart
+        - Stem en geluid
+        - Android Auto
+        - Tanken en laden
+        - Instellingen en menu's
+        - Website
+        - Iets anders
+    validations:
+      required: true
+  - type: dropdown
+    id: hoe-vaak
+    attributes:
+      label: Hoe vaak zou je dit gebruiken?
+      options:
+        - Bijna elke rit
+        - Elke week
+        - Af en toe
+        - Weet ik niet
+  - type: textarea
+    id: extra
+    attributes:
+      label: Voorbeelden en andere informatie
+      description: Hoe los je het nu op? Een schets of voorbeeld uit een andere app mag ook.

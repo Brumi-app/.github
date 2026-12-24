@@ -1,0 +1,106 @@
+# Voor agents: een issue via de API vult dit formulier niet vanzelf in. Gebruik dan elk "label" hieronder als kop (### label),
+# in deze volgorde, en zet de labels van dit formulier er zelf op. Weet je iets niet, schrijf "Onbekend". Vul nooit iets in dat je niet weet.
+# De koppen zijn vaste ankers voor de triage. Wijzig je een "label" of "id", controleer dan ook de triage-instructies.
+name: 🐞 Er werkt iets niet
+description: De app of website crasht, hapert of doet iets anders dan je verwacht.
+title: "[Bug] "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dank je voor je melding! Alleen de velden met een sterretje zijn verplicht. English or German is fine too.
+
+        **Dit issue is openbaar.** Laat je adres, kenteken, e-mailadres en ritgegevens weg, ook op schermafbeeldingen. Gaat het om een beveiligingslek? Beschrijf het hier dan niet, maar vraag via "Vraag of hulp" om contact.
+
+        Klopt een weg, bord, flitser of route niet? Gebruik dan "Kaart, route of verkeer klopt niet".
+  - type: textarea
+    id: wat-gebeurt-er
+    attributes:
+      label: Wat gebeurt er?
+      description: Beschrijf wat je ziet of hoort. Neem een foutmelding letterlijk over.
+      placeholder: Als ik van thema wissel, zoomt de kaart helemaal uit.
+    validations:
+      required: true
+  - type: textarea
+    id: verwacht
+    attributes:
+      label: Wat had je verwacht?
+      placeholder: De kaart blijft op dezelfde plek en zoomstand.
+    validations:
+      required: true
+  - type: textarea
+    id: stappen
+    attributes:
+      label: Hoe kunnen we het nadoen?
+      description: Weet je het niet precies? Vertel dan wat je aan het doen was.
+      placeholder: |
+        1. Start een rit
+        2. Open het menu en kies een ander thema
+        3. Kijk naar de kaart
+    validations:
+      required: true
+  - type: dropdown
+    id: waar
+    attributes:
+      label: Waar gebeurt het?
+      multiple: true
+      options:
+        - Telefoon
+        - Android Auto
+        - Website
+        - Installeren of bijwerken
+        - Ergens anders
+    validations:
+      required: true
+  - type: dropdown
+    id: hoe-vaak
+    attributes:
+      label: Hoe vaak gebeurt het?
+      options:
+        - Altijd
+        - Soms
+        - Eén keer
+        - Weet ik niet
+    validations:
+      required: true
+  - type: dropdown
+    id: gevolg
+    attributes:
+      label: Hoeveel last heb je ervan?
+      options:
+        - Ik kan niet verder of de app sluit af
+        - Het leidt af of geeft verkeerde aanwijzingen tijdens het rijden
+        - Vervelend, maar ik kan verder
+        - Klein schoonheidsfoutje
+    validations:
+      required: true
+  - type: input
+    id: versie
+    attributes:
+      label: Versie van Brumi
+      description: Weet je het niet? Vul dan "Onbekend" in. Bij de website mag dit "n.v.t." zijn.
+      placeholder: 0.3.1
+    validations:
+      required: true
+  - type: input
+    id: toestel
+    attributes:
+      label: Telefoon en Android-versie
+      placeholder: Pixel 9, Android 16
+  - type: input
+    id: auto
+    attributes:
+      label: Auto of autoscherm
+      description: Alleen bij Android Auto.
+      placeholder: Volkswagen ID.3 uit 2023, draadloos verbonden
+  - type: input
+    id: thema
+    attributes:
+      label: Thema en schermstand
+      placeholder: Retro Arcade, nacht, liggend
+  - type: textarea
+    id: extra
+    attributes:
+      label: Beelden, logs en andere informatie
+      description: Sleep een schermafbeelding of video hierheen. Maak die nooit tijdens het rijden.
